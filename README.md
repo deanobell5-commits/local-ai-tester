@@ -22,4 +22,4 @@ New models are tested the same way and slotted into the list where their score p
 ## Licence
 MIT — free to use, copy and change; keep the copyright notice. See LICENSE.
 
-Donations welcome, never required.
+Donations welcome, never required: https://ko-fi.com/deanobell
