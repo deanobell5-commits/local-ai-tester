@@ -4,7 +4,7 @@ A fair league table of 35 local AI models, tested on a real home PC, plus the fr
 
 **Chart:** open `index.html` (or `Local-AI-Standings-2026-12-18.pdf`) — all 35 tested models ranked, plain-English guide included, no gobbledegook.
 
-**Download:** [AI-Tester-0.1.9-Codex-Signed.zip](https://github.com/deanobell5-commits/local-ai-tester/releases/download/v0.1.9/AI-Tester-0.1.9-Codex-Signed.zip) (AI Tester 0.1.9, Windows). Unblock the ZIP before extracting. If SmartScreen appears: More info, then Run anyway. Needs free Ollama; Docker is used for the coding tests.
+**Download:** [AI-Tester-ChatGPT-Native-Bundle2-RC3-20261221.zip](https://github.com/deanobell5-commits/local-ai-tester/releases/download/v0.2.0/AI-Tester-ChatGPT-Native-Bundle2-RC3-20261221.zip) (AI Tester 0.2.0 Bundle 2, Windows). Unblock the ZIP before extracting. If SmartScreen appears: More info, then Run anyway. Needs free Ollama; Docker is used for the coding tests.
 
 ## Current leaders (18 Dec 2026 edition)
 
