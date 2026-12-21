@@ -4,7 +4,7 @@ A fair league table of 35 local AI models, tested on a real home PC, plus the fr
 
 **Chart:** open `index.html` (or `Local-AI-Standings-2026-12-18.pdf`) — all 35 tested models ranked, plain-English guide included, no gobbledegook.
 
-**Download:** `LocalAI-Muse-Fairness12-017-20261219.zip` (AI Tester 0.1.7, Windows). Unblock the ZIP before extracting. SmartScreen may say unknown publisher because it is unsigned: More info, then Run anyway. Needs free Ollama; Docker is used for the coding tests.
+**Download:** [AI-Tester-0.1.9-Codex-Signed.zip](https://github.com/deanobell5-commits/local-ai-tester/releases/download/v0.1.9/AI-Tester-0.1.9-Codex-Signed.zip) (AI Tester 0.1.9, Windows). Unblock the ZIP before extracting. If SmartScreen appears: More info, then Run anyway. Needs free Ollama; Docker is used for the coding tests.
 
 ## Current leaders (18 Dec 2026 edition)
 
@@ -32,7 +32,7 @@ Tell us your PC specs (graphics card and VRAM especially), the model you tested,
 
 ## Living list
 
-New models are tested the same way and slotted into the list where their score puts them. Check the edition date for the newest results. Older files in this repo (the 32-model chart and AI Tester 0.1.2) are previous editions — use the 35-model standings and 0.1.7 above.
+New models are tested the same way and slotted into the list where their score puts them. Check the edition date for the newest results. Older files in this repo (the 32-model chart and AI Tester 0.1.2) are previous editions — use the 35-model standings and 0.1.9 above.
 
 ## Licence
 
