@@ -1,16 +1,14 @@
 # Local AI Tester
 
-A fair league table of 35 local AI models, tested on a real home PC, plus the free tester programme that produced it.
+A fair league table of 39 local AI models, tested on a real home PC, plus the free tester programme that produced it.
 
-**Chart:** open `index.html` (or `Local-AI-Standings-2026-12-18.pdf`) — all 35 tested models ranked, plain-English guide included, no gobbledegook.
+**Chart:** open `index.html` (or `Local-AI-Standings-2026-12-26.pdf`) — all 39 tested models ranked, plain-English guide included, no gobbledegook.
 
 **Download:** [AI-Tester-ChatGPT-Native-Bundle2-RC3-20261221.zip](https://github.com/deanobell5-commits/local-ai-tester/releases/download/v0.2.0/AI-Tester-ChatGPT-Native-Bundle2-RC3-20261221.zip) (AI Tester 0.2.0 Bundle 2, Windows). Unblock the ZIP before extracting. If SmartScreen appears: More info, then Run anyway. Needs free Ollama; Docker is used for the coding tests.
 
-## Current leaders (18 Dec 2026 edition)
+## Current leaders (26 December 2026 edition)
 
-- Main No.1: granite4.1:8b — 12/12 on Fairness-12.
-- Overall leader: gemma-4-12b — 21/24 on the harder tie-break exam.
-- granite4.1:8b scored 20/24 on that tie-break, joint second.
+- The top score of 12/12 is held by Granite 4.1 8B at No. 1 and LFM2.5 8B A1B at No. 2, with their final order to be settled by LFM2.5's tie-break run.
 
 ## How it works
 
@@ -32,7 +30,7 @@ Tell us your PC specs (graphics card and VRAM especially), the model you tested,
 
 ## Living list
 
-New models are tested the same way and slotted into the list where their score puts them. Check the edition date for the newest results. Older files in this repo (the 32-model chart and AI Tester 0.1.2) are previous editions — use the 35-model standings and 0.1.9 above.
+New models are tested the same way and slotted into the list where their score puts them. Check the edition date for the newest results. Older files in this repo (the 32-model chart and AI Tester 0.1.2) are previous editions — use the 39-model standings and 0.1.9 above.
 
 ## Licence
 
@@ -43,4 +41,3 @@ Donations welcome, never required: https://ko-fi.com/deanobell
 ## Code signing policy
 
 Free code signing provided by SignPath.io, certificate by SignPath Foundation
-
